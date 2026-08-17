@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ch5_glm_anova",
+  "source_file": "Medical_Statistics/ch5.sas",
+  "source_blob_sha": "476be1118c865c160009cb4da5b17549f740e207",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "First exercise from ch5.sas: inline medicine dataset (trt/x/y, 20 rows) run through PROC SORT, PROC BOXPLOT, PROC SGPLOT, and PROC GLM for ANOVA + ANCOVA. Fully self-contained in the original (inline CARDS) -- no substitution needed; trimmed to the first exercise (dropped the second exercise's separate data1 block) to keep the bundle focused."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ch7_1_lifetest",
+  "source_file": "Medical_Statistics/ch7-1.sas",
+  "source_blob_sha": "3d99d10dcd001d296d1a4e72ce527d12da1a8042",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "Two of the three PROC LIFETEST examples from ch7-1.sas (remission-time KM estimate, then a two-group STRATA comparison). Inline CARDS, no data substitution needed. Moved the two SYMBOL1/SYMBOL2 statements ahead of the second PROC LIFETEST step -- in the original they sit inside the PROC LIFETEST statement block, which SAS 9.4 does not accept (SYMBOLn are global SAS/GRAPH statements, not LIFETEST statements); relocating them ahead of the PROC step preserves the author's intent (setting line styles for the survival plot) as valid SAS. Dropped the first (life-table/angina) example, which used METHOD=LIFE with INTERVALS, to keep the bundle to one clean technique."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ch4_logistic",
+  "source_file": "Medical_Statistics/ch4.sas",
+  "source_blob_sha": "70e93184d15867ee4c743a23113010910e04f51d",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "Both PROC LOGISTIC examples from ch4.sas: (1) the liver dataset (100 rows, inline CARDS) fit for remission/treatment with an effect plot, then saved with OUTMODEL and scored against two new observations via SCORE; (2) a second, FREQ-weighted grouped logistic fit (cure/type/trt). Fully self-contained in the original (inline CARDS) except one DATA step that re-read the same liver data from a hardcoded local path (C:\\Users\\UOS\\Desktop\\TA\\liver.txt, an unused re-read never referenced downstream) -- dropped rather than substituted since it added nothing the in-memory `liver` dataset didn't already provide."
+}

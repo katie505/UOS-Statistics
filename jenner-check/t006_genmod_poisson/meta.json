@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_genmod_poisson",
+  "source_file": "Regression_Analysis_2/RA2_HW_05_1.sas",
+  "source_blob_sha": "dd7fb0ef6cf8b5c21aa6160b4e05d7c4d92a30c6",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "PROC REG + PROC GENMOD (Poisson regression) exercise from RA2_HW_05_1.sas: a count (number) regressed on age, first linearly then with a quadratic age2 term. Substituted a small inline DATA step (20 rows, same age/number shape) for the original's `proc import ... data1.xlsx` from a hardcoded local path, since the spreadsheet isn't in the repo; mock counts follow an inverted-U in age so both the linear and quadratic PROC GENMOD fits exercise real (and materially different) model behavior. Dropped the PROC GPLOT calls (SAS/GRAPH, legacy graphics) since they only re-plot values already in the PROC REG/GENMOD listings; kept the PROC PRINT of the final fitted dataset instead."
+}

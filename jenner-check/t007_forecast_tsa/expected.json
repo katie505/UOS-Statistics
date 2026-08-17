@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:22:03.005505Z",
+  "_captured_run_id": "r_6b4e76a7221a4bc7a93dee42f4f2332d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mindex (36 rows, 2 columns).",
+    "NOTE: Output dataset created with 42 observations.",
+    "NOTE: PROC PRINT completed: 42 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

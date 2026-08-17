@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA income
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote income (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=income
+
+NOTE: PROC PRINT completed: 20 observations printed, 3 variables
+NOTE: PROC DISCRIM data=income method=Normal pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   no: 9
+NOTE:   yes: 11
+NOTE: Class Means:
+NOTE:   no: 44.5778, 2.2889
+NOTE:   yes: 79.9818, 3.3727
+NOTE: Resubstitution Error Rate: 0.1000
+NOTE: Confusion Matrix:
+NOTE:      9    0
+NOTE:      2    9
+NOTE: PROC DISCRIM: 20 observations, 2 variables, method=Normal, pool=Yes
+NOTE: PROC DISCRIM data=income method=Normal pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   no: 9
+NOTE:   yes: 11
+NOTE: Class Means:
+NOTE:   no: 44.5778, 2.2889
+NOTE:   yes: 79.9818, 3.3727
+NOTE: Resubstitution Error Rate: 0.1000
+NOTE: Confusion Matrix:
+NOTE:      9    0
+NOTE:      2    9
+NOTE: Misclassified Observations:
+NOTE:   Obs  True Class      Predicted Class
+NOTE:     1  yes             no
+NOTE:     4  yes             no
+NOTE: PROC DISCRIM: 20 observations, 2 variables, method=Normal, pool=Yes
+NOTE: PROC PRINT data=local
+
+NOTE: PROC PRINT completed: 20 observations printed, 6 variables
+NOTE: DATA test
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote test (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=test
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC DISCRIM data=local method=Normal pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   no: 9
+NOTE:   yes: 11
+NOTE: Class Means:
+NOTE:   no: 44.5778, 2.2889
+NOTE:   yes: 79.9818, 3.3727
+NOTE: Resubstitution Error Rate: 0.1000
+NOTE: Confusion Matrix:
+NOTE:      9    0
+NOTE:      2    9
+NOTE: PROC DISCRIM: 20 observations, 2 variables, method=Normal, pool=Yes
+NOTE: PROC PRINT data=test_out
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables

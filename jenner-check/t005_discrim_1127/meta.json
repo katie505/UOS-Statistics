@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_discrim_1127",
+  "source_file": "Multivariate_Statistics/1127.sas",
+  "source_blob_sha": "f60f118b5b7ace118a07723e5d37515032761b10",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "First exercise from 1127.sas: a credit-card-ownership PROC DISCRIM (linear discriminant analysis on income/size, own as the class). Substituted a small inline DATA step (20 rows, same own/income/size shape) for the original's `proc import ... income.csv` from a hardcoded local path, since the CSV isn't in the repo. The held-out `test` scoring step (three unlabeled observations classified via TESTDATA=/TESTOUT=) is unmodified. Also dropped the bare TESTLIST option from the final PROC DISCRIM call -- Jenner's parser doesn't yet accept it (tracked separately) though TESTDATA=/TESTOUT= on the same statement work fine; dropping it changes nothing about what gets classified or printed, only suppresses an extra per-observation listing style. Dropped the file's second exercise (skull.csv cross-validation) since it needs an external dataset with no natural small mock."
+}
