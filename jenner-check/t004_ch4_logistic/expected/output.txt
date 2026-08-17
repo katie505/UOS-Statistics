@@ -1,0 +1,424 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.LIVER      
+Response Variable          y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+            Response Profile            
+      Probability modeled is y='1'      
+
+Ordered Value  y         Total Frequency
+-------------  --------  ---------------
+            1  0                      48
+            2  1                      52
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+trt       A                        1
+          B                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                Model Fit Statistics                
+
+Criterion   Intercept Only  Intercept and Covariates
+----------  --------------  ------------------------
+AIC                140.469                   127.578
+SC                 143.075                   135.393
+-2 Log L           138.469                   121.578
+Dispersion               .                    1.0000
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     16.8915         2      0.0002
+Score                15.6140         2      0.0004
+Wald                 13.3647         2      0.0013
+
+                   Analysis of Maximum Likelihood Estimates                    
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ----------  ----------
+Intercept                   1    1.9580          0.5971     10.7515      0.0010
+trt        A                1   -0.5794          0.2333      6.1660      0.0130
+remission                   1   -0.1906          0.0563     11.4727      0.0007
+
+  Deviance and Pearson Goodness-of-Fit Statistics  
+
+Criterion     Value        DF  Value/DF  Pr > ChiSq
+---------  --------  --------  --------  ----------
+Deviance   121.5779        97    1.2534      0.0464
+Pearson     98.8161        97    1.0187      0.4296
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+trt A vs B           0.314         0.126         0.783
+remission            0.826         0.740         0.923
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      67.3  Somers' D     0.431
+Percent Discordant      24.2  Gamma         0.471
+Percent Tied             8.4  Tau-a         0.217
+Pairs                   2496  c             0.716
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.LIVER      
+Response Variable          y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+            Response Profile            
+      Probability modeled is y='1'      
+
+Ordered Value  y         Total Frequency
+-------------  --------  ---------------
+            1  0                      48
+            2  1                      52
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+trt       A                        1
+          B                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                Model Fit Statistics                
+
+Criterion   Intercept Only  Intercept and Covariates
+----------  --------------  ------------------------
+AIC                140.469                   127.578
+SC                 143.075                   135.393
+-2 Log L           138.469                   121.578
+Dispersion               .                    1.0000
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     16.8915         2      0.0002
+Score                15.6140         2      0.0004
+Wald                 13.3647         2      0.0013
+
+                   Analysis of Maximum Likelihood Estimates                    
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ----------  ----------
+Intercept                   1    1.9580          0.5971     10.7515      0.0010
+trt        A                1   -0.5794          0.2333      6.1660      0.0130
+remission                   1   -0.1906          0.0563     11.4727      0.0007
+
+  Deviance and Pearson Goodness-of-Fit Statistics  
+
+Criterion     Value        DF  Value/DF  Pr > ChiSq
+---------  --------  --------  --------  ----------
+Deviance   121.5779        97    1.2534      0.0464
+Pearson     98.8161        97    1.0187      0.4296
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+trt A vs B           0.314         0.126         0.783
+remission            0.826         0.740         0.923
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      67.3  Somers' D     0.431
+Percent Discordant      24.2  Gamma         0.471
+Percent Tied             8.4  Tau-a         0.217
+Pairs                   2496  c             0.716
+
+
+  Obs  trt  remission  y  _LEVEL_  PRED_PROB
+-----  ---  ---------  -  -------  ---------
+    1  A            3  0        1   0.691406
+    2  A            3  1        1   0.691406
+    3  A            3  1        1   0.691406
+    4  A            6  1        1   0.558427
+    5  A           15  0        1    0.18528
+    6  A            6  1        1   0.558427
+    7  A            6  1        1   0.558427
+    8  A            6  1        1   0.558427
+    9  A           15  0        1    0.18528
+   10  A           15  0        1    0.18528
+   11  A           12  0        1   0.287193
+   12  A           18  0        1    0.11376
+   13  A            6  1        1   0.558427
+   14  A           15  0        1    0.18528
+   15  A            6  1        1   0.558427
+   16  A           15  0        1    0.18528
+   17  A           12  1        1   0.287193
+   18  A            9  0        1   0.416505
+   19  A            6  1        1   0.558427
+   20  A            6  0        1   0.558427
+   21  A            6  0        1   0.558427
+   22  A            6  0        1   0.558427
+   23  A            3  1        1   0.691406
+   24  A           18  0        1    0.11376
+   25  A            9  0        1   0.416505
+   26  A           12  1        1   0.287193
+   27  A            6  0        1   0.558427
+   28  A            9  1        1   0.416505
+   29  A            9  1        1   0.416505
+   30  A            3  0        1   0.691406
+   31  A            9  1        1   0.416505
+   32  A           12  0        1   0.287193
+   33  A           12  0        1   0.287193
+   34  A            3  0        1   0.691406
+   35  A           12  0        1   0.287193
+   36  A           12  0        1   0.287193
+   37  A           12  0        1   0.287193
+   38  A            9  1        1   0.416505
+   39  A            6  1        1   0.558427
+   40  A           12  0        1   0.287193
+   41  A            6  0        1   0.558427
+   42  A           15  1        1    0.18528
+   43  A            9  0        1   0.416505
+   44  A            3  1        1   0.691406
+   45  A            9  0        1   0.416505
+   46  A            9  0        1   0.416505
+   47  A            9  0        1   0.416505
+   48  A            9  0        1   0.416505
+   49  A            9  1        1   0.416505
+   50  A           12  1        1   0.287193
+   51  A            3  1        1   0.691406
+   52  B            9  1        1   0.694576
+   53  B            3  0        1    0.87712
+   54  B           12  1        1   0.562098
+   55  B            3  1        1    0.87712
+   56  B            3  1        1    0.87712
+   57  B           15  1        1    0.42013
+   58  B            9  1        1   0.694576
+   59  B           12  1        1   0.562098
+   60  B            3  1        1    0.87712
+   61  B            9  1        1   0.694576
+   62  B           15  1        1    0.42013
+   63  B            9  1        1   0.694576
+   64  B            6  1        1   0.801153
+   65  B            9  1        1   0.694576
+   66  B            6  1        1   0.801153
+   67  B           12  0        1   0.562098
+   68  B            9  0        1   0.694576
+   69  B           15  0        1    0.42013
+   70  B           15  1        1    0.42013
+   71  B            9  0        1   0.694576
+   72  B            9  0        1   0.694576
+   73  B           12  1        1   0.562098
+   74  B            3  1        1    0.87712
+   75  B            6  1        1   0.801153
+   76  B            6  1        1   0.801153
+   77  B           12  0        1   0.562098
+   78  B           12  0        1   0.562098
+   79  B           12  1        1   0.562098
+   80  B            3  1        1    0.87712
+   81  B           12  1        1   0.562098
+   82  B            3  1        1    0.87712
+   83  B           12  1        1   0.562098
+   84  B            6  1        1   0.801153
+   85  B            6  1        1   0.801153
+   86  B            9  1        1   0.694576
+   87  B           15  0        1    0.42013
+   88  B           15  0        1    0.42013
+   89  B           12  0        1   0.562098
+   90  B            9  0        1   0.694576
+   91  B           12  0        1   0.562098
+   92  B           15  0        1    0.42013
+   93  B           18  1        1   0.290252
+   94  B           12  0        1   0.562098
+   95  B           15  1        1    0.42013
+   96  B           15  0        1    0.42013
+   97  B           15  0        1    0.42013
+   98  B           18  0        1   0.290252
+   99  B           18  1        1   0.290252
+  100  B           18  0        1   0.290252
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.LIVER      
+Response Variable          y               
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+            Response Profile            
+      Probability modeled is y='1'      
+
+Ordered Value  y         Total Frequency
+-------------  --------  ---------------
+            1  0                      48
+            2  1                      52
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+trt       A                        1
+          B                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                Model Fit Statistics                
+
+Criterion   Intercept Only  Intercept and Covariates
+----------  --------------  ------------------------
+AIC                140.469                   127.578
+SC                 143.075                   135.393
+-2 Log L           138.469                   121.578
+Dispersion               .                    1.0000
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     16.8915         2      0.0002
+Score                15.6140         2      0.0004
+Wald                 13.3647         2      0.0013
+
+                   Analysis of Maximum Likelihood Estimates                    
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ----------  ----------
+Intercept                   1    1.9580          0.5971     10.7515      0.0010
+trt        A                1   -0.5794          0.2333      6.1660      0.0130
+remission                   1   -0.1906          0.0563     11.4727      0.0007
+
+  Deviance and Pearson Goodness-of-Fit Statistics  
+
+Criterion     Value        DF  Value/DF  Pr > ChiSq
+---------  --------  --------  --------  ----------
+Deviance   121.5779        97    1.2534      0.0464
+Pearson     98.8161        97    1.0187      0.4296
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+trt A vs B           0.314         0.126         0.783
+remission            0.826         0.740         0.923
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      67.3  Somers' D     0.431
+Percent Discordant      24.2  Gamma         0.471
+Percent Tied             8.4  Tau-a         0.217
+Pairs                   2496  c             0.716
+
+
+  Obs  trt  remission  F_1           P_1
+-----  ---  ---------  ---  ------------
+    1  A           13  1    0.3727746043
+    2  B            7  1    0.6510159674
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.CURE       
+Response Variable          outcome         
+Number of Response Levels  2               
+Frequency Variable         count           
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read       523
+Number of Observations Used       523
+
+            Response Profile            
+ Probability modeled is outcome='cured' 
+
+Ordered Value  outcome   Total Frequency
+-------------  --------  ---------------
+            1  cured                 408
+            2  uncured               115
+
+       Class Level Information        
+
+                     Design Variables
+Class     Value                       
+--------  --------  --------  --------
+type      M                1          
+          T               -1          
+trt       A                1         0
+          B                0         1
+          C               -1        -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC               552.994                   533.230
+SC                557.253                   550.269
+-2 Log L          550.994                   525.230
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     25.7635         3      <.0001
+Score                25.9463         3      <.0001
+Wald                 24.6403         3      <.0001
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    1.3131          0.1139         132.9080      <.0001
+type       M                1    0.3608          0.1101          10.7344      0.0011
+trt        A                1    0.1836          0.1611           1.2983      0.2545
+trt        B                1    0.3124          0.1788           3.0526      0.0806
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+type M vs T           2.058         1.336         3.169
+trt A vs C            1.973         1.207         3.224
+trt B vs C            2.244         1.286         3.917
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      56.0  Somers' D     0.285
+Percent Discordant      27.5  Gamma         0.342
+Percent Tied            16.6  Tau-a         0.098
+Pairs                  46920  c             0.643
+

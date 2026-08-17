@@ -1,0 +1,62 @@
+The FORECAST Procedure
+
+Variables Forecasted: mindex
+Number of Observations: 36
+Forecast Periods: 6
+
+
+
+The FORECAST Procedure
+
+Variables Forecasted: mindex
+Number of Observations: 36
+Forecast Periods: 6
+
+
+
+
+  Obs   DATE    _TYPE_     MINDEX  RESIDUAL_MINDEX
+-----  -----  --------  ---------  ---------------
+    1   9497  ACTUAL         10.1                0
+    2   9528  ACTUAL         10.1              0.3
+    3   9556  ACTUAL       10.388            0.212
+    4   9587  ACTUAL     10.59152          0.30848
+    5   9617  ACTUAL    10.887661         0.312339
+    6   9648  ACTUAL    11.187506         0.312494
+    7   9678  ACTUAL      11.4875           0.2125
+    8   9709  ACTUAL      11.6915           0.3085
+    9   9740  ACTUAL     11.98766          0.31234
+   10   9770  ACTUAL    12.287506         0.312494
+   11   9801  ACTUAL      12.5875           0.2125
+   12   9831  ACTUAL      12.7915           0.3085
+   13   9862  ACTUAL     13.08766          0.31234
+   14   9893  ACTUAL    13.387506         0.312494
+   15   9921  ACTUAL      13.6875           0.3125
+   16   9952  ACTUAL      13.9875           0.2125
+   17   9982  ACTUAL      14.1915           0.3085
+   18  10013  ACTUAL     14.48766          0.31234
+   19  10043  ACTUAL    14.787506         0.312494
+   20  10074  ACTUAL      15.0875           0.3125
+   21  10105  ACTUAL      15.3875           0.2125
+   22  10135  ACTUAL      15.5915           0.3085
+   23  10166  ACTUAL     15.88766          0.31234
+   24  10196  ACTUAL    16.187506         0.312494
+   25  10227  ACTUAL      16.4875           0.3125
+   26  10258  ACTUAL      16.7875           0.2125
+   27  10287  ACTUAL      16.9915           0.3085
+   28  10318  ACTUAL     17.28766          0.31234
+   29  10348  ACTUAL    17.587506         0.312494
+   30  10379  ACTUAL      17.8875           0.3125
+   31  10409  ACTUAL      18.1875           0.3125
+   32  10440  ACTUAL      18.4875           0.2125
+   33  10471  ACTUAL      18.6915           0.3085
+   34  10501  ACTUAL     18.98766          0.31234
+   35  10532  ACTUAL    19.287506         0.312494
+   36  10562  ACTUAL      19.5875           0.3125
+   37  10593  FORECAST    19.8875                .
+   38  10624  FORECAST    19.8875                .
+   39  10652  FORECAST    19.8875                .
+   40  10683  FORECAST    19.8875                .
+   41  10713  FORECAST    19.8875                .
+   42  10744  FORECAST    19.8875                .
+

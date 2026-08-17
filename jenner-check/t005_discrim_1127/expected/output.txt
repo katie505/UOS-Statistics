@@ -1,0 +1,147 @@
+
+  Obs  own  income  size
+-----  ---  ------  ----
+    1  yes      60     3
+    2  yes    85.5   3.5
+    3  yes    64.8   3.1
+    4  yes    61.5   2.2
+    5  yes      87   3.4
+    6  yes   110.1   4.5
+    7  yes    91.9   3.6
+    8  no       45     2
+    9  no     55.5   2.3
+   10  no       38   1.9
+   11  no       27   1.8
+   12  no       33   2.2
+   13  no       62   2.9
+   14  no     49.5   2.5
+   15  yes    75.5   2.9
+   16  yes    95.2   3.9
+   17  no     41.2   2.6
+   18  yes    68.4   3.3
+   19  no       50   2.4
+   20  yes    79.9   3.7
+
+
+                          The DISCRIM Procedure
+
+      Total Sample Size          20    DF Total              19
+      Variables                   2    DF Within Classes     18
+      Classes                     2
+
+                        Prior Probabilities for Classification
+
+                              no         yes
+
+     Prior                0.4500      0.5500
+     Frequency                 9          11
+
+                      Class Level Information for Discriminant Analysis
+
+      no: 44.5778  2.2889
+      yes: 79.9818  3.3727
+
+               Classification Summary for Calibration Data: Classification Results
+
+           9     0
+           2     9
+
+      Error Count Estimates for Classification Results
+      Total Error Rate: 0.1000
+
+
+                          The DISCRIM Procedure
+
+      Total Sample Size          20    DF Total              19
+      Variables                   2    DF Within Classes     18
+      Classes                     2
+
+                        Prior Probabilities for Classification
+
+                              no         yes
+
+     Prior                0.4500      0.5500
+     Frequency                 9          11
+
+                      Class Level Information for Discriminant Analysis
+
+      no: 44.5778  2.2889
+      yes: 79.9818  3.3727
+
+               Classification Summary for Calibration Data: Classification Results
+
+           9     0
+           2     9
+
+      Error Count Estimates for Classification Results
+      Total Error Rate: 0.1000
+
+      Observations Misclassified by Discriminant Analysis
+
+      Obs  True Class         Classified into Class
+      ---  ---------------    ---------------------
+        1  yes                  no
+        4  yes                  no
+
+  Obs  own  income  size  _INTO_      _NO_     _YES_
+-----  ---  ------  ----  ------  --------  --------
+    1  yes      60     3  no       0.59768   0.40232
+    2  yes    85.5   3.5  yes     0.013753  0.986247
+    3  yes    64.8   3.1  yes     0.381414  0.618586
+    4  yes    61.5   2.2  no       0.55103   0.44897
+    5  yes      87   3.4  yes     0.010622  0.989378
+    6  yes   110.1   4.5  yes     0.000146  0.999854
+    7  yes    91.9   3.6  yes     0.004313  0.995687
+    8  no       45     2  no      0.961325  0.038675
+    9  no     55.5   2.3  no      0.782678  0.217322
+   10  no       38   1.9  no      0.988914  0.011086
+   11  no       27   1.8  no      0.998488  0.001512
+   12  no       33   2.2  no       0.99535   0.00465
+   13  no       62   2.9  no      0.510922  0.489078
+   14  no     49.5   2.5  no      0.912756  0.087244
+   15  yes    75.5   2.9  yes     0.083086  0.916914
+   16  yes    95.2   3.9  yes     0.002307  0.997693
+   17  no     41.2   2.6  no      0.978975  0.021025
+   18  yes    68.4   3.3  yes     0.239454  0.760546
+   19  no       50   2.4  no      0.906132  0.093868
+   20  yes    79.9   3.7  yes     0.036311  0.963689
+
+  Obs  xvalues  own_test  income  size
+-----  -------  --------  ------  ----
+    1        1              60.5  19.5
+    2        2                79    18
+    3        3                88    17
+
+
+                          The DISCRIM Procedure
+
+      Total Sample Size          20    DF Total              19
+      Variables                   2    DF Within Classes     18
+      Classes                     2
+
+                        Prior Probabilities for Classification
+
+                              no         yes
+
+     Prior                0.4500      0.5500
+     Frequency                 9          11
+
+                      Class Level Information for Discriminant Analysis
+
+      no: 44.5778  2.2889
+      yes: 79.9818  3.3727
+
+               Classification Summary for Calibration Data: Classification Results
+
+           9     0
+           2     9
+
+      Error Count Estimates for Classification Results
+      Total Error Rate: 0.1000
+
+  Obs  xvalues  own_test  income  size  _INTO_      _NO_     _YES_
+-----  -------  --------  ------  ----  ------  --------  --------
+    1        1              60.5  19.5  yes     0.204452  0.795548
+    2        2                79    18  yes     0.010377  0.989623
+    3        3                88    17  yes     0.002268  0.997732
+

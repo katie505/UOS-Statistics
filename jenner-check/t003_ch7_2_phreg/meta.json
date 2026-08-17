@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ch7_2_phreg",
+  "source_file": "Medical_Statistics/ch7-2.sas",
+  "source_blob_sha": "ec3f59bb36405ce4d64f227491e12bf14bbd2136",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "HSV-2 recurrence-time example from ch7-2.sas: inline dataset (48 rows) with a derived trt indicator, fit with PROC PHREG (Cox proportional hazards) on x and trt. Fully self-contained in the original (inline CARDS) -- no substitution needed. Dropped the file's other PROC LIFEREG/PROC LIFETEST/PROC GPLOT examples (lung dataset) to keep the bundle to one clean technique (Cox regression); those exercise PROCs already covered by other bundles in this PR."
+}

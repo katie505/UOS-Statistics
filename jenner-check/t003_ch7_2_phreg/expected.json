@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T17:15:02.425783Z",
+  "_captured_run_id": "r_021a4060bed8414490a514984cd712c3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote hsv2 (48 rows, 5 columns).",
+    "NOTE: PROC PHREG using Python wrapper"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

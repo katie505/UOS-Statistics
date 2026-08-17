@@ -1,0 +1,117 @@
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for y
+
+trt                   N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                     4        31.00        31.80        34.60        37.15        37.70        34.48         3.19
+2                     4        30.40        30.55        31.20        32.75        33.80        31.65         1.54
+3                     4        28.90        29.00        29.65        32.70        35.20        30.85         2.96
+4                     4        27.00        28.75        32.75        35.70        36.40        32.23         4.30
+5                     4        21.80        22.60        24.00        27.45        30.30        25.03         3.70
+------------------------------------------------------------------------------------------------------------
+      The GLM Procedure      
+   Class Level Information   
+
+Class       Levels  Values   
+--------  --------  ---------
+trt              5  1 2 3 4 5
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4       198.40700     49.60175      4.64    0.0122
+Error                  15       160.26250     10.68417                    
+Corrected Total        19       358.66950                                 
+
+R-Square  Coeff Var  Root MSE     y Mean
+--------  ---------  --------  ---------
+0.553175   10.59706  3.268664  30.845000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+trt              4  198.40700     49.60175      4.64    0.0122
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+trt              4    198.40700     49.60175      4.64    0.0122
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  34.47500         1.63433     21.09    <.0001
+trt 2      -2.82500         2.31129     -1.22    0.2405
+trt 3      -3.62500         2.31129     -1.57    0.1376
+trt 4      -2.25000         2.31129     -0.97    0.3458
+trt 5      -9.45000         2.31129     -4.09    0.0010
+
+   Least Squares Means for trt    
+
+trt       y LSMEAN  Standard Error
+--------  --------  --------------
+1          34.4750          1.6343
+2          31.6500          1.6343
+3          30.8500          1.6343
+4          32.2250          1.6343
+5          25.0250          1.6343
+
+      The GLM Procedure      
+   Class Level Information   
+
+Class       Levels  Values   
+--------  --------  ---------
+trt              5  1 2 3 4 5
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5       290.93550     58.18710     12.03    0.0001
+Error                  14        67.73400      4.83814                    
+Corrected Total        19       358.66950                                 
+
+R-Square  Coeff Var  Root MSE     y Mean
+--------  ---------  --------  ---------
+0.811152    7.13107  2.199578  30.845000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+trt              4  198.40700     49.60175     10.25    0.0004
+x                1   92.52850     92.52850     19.12    0.0006
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+trt              4     34.18810      8.54703      1.77    0.1917
+x                1     92.52850     92.52850     19.12    0.0006
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  13.94367         4.82191      2.89    0.0118
+trt 2      -2.76849         1.55539     -1.78    0.0968
+trt 3      -1.66605         1.61856     -1.03    0.3208
+trt 4      -1.62841         1.56182     -1.04    0.3148
+trt 5      -4.59029         1.91153     -2.40    0.0308
+x           0.75344         0.17229      4.37    0.0006
+
+   Least Squares Means for trt    
+
+trt       y LSMEAN  Standard Error
+--------  --------  --------------
+1          32.9756          1.1520
+2          30.2072          1.1482
+3          31.3096          1.1048
+4          31.3472          1.1180
+5          28.3854          1.3416
+

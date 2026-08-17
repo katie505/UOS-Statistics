@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:20:28.861792Z",
+  "_captured_run_id": "r_98901e83a2384035a9a4b11f5ae08196",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: OUTPUT dataset 'D' created with 20 observations.",
+    "NOTE: PROC PRINT completed: 20 observations printed, 5 variables",
+    "NOTE: Wrote c (20 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

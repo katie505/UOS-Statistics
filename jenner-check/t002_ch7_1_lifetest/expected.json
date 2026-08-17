@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:13:57.939825Z",
+  "_captured_run_id": "r_b7a835264136462885f34add75654ee6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: SYMBOL1 statement processed (INTERPOL=NONE, VALUE=NONE).",
+    "NOTE: Wrote M1 (30 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

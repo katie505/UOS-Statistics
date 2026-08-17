@@ -1,0 +1,45 @@
+     The PHREG Procedure     
+      Model Information      
+
+Data Set            WORK.HSV2
+Dependent Variable  time     
+Censoring Variable  censor   
+Censoring Value(s)  0        
+Ties Handling       BRESLOW  
+
+Number of Observations Read        48
+Number of Observations Used        48
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      48        31        17             35.42
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L              203.360          192.917
+AIC                   203.360          196.917
+SBC                   203.360          199.785
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     10.4437         2      0.0054
+Wald                 10.3821         2      0.0056
+Score                10.6468         2      0.0049
+
+                     Analysis of Maximum Likelihood Estimates                      
+
+Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+---------  --------  --------  --------------  ----------  ----------  ------------
+x                 1   0.17293         0.06554      6.9628      0.0083         1.189
+trt               1  -0.87923         0.37410      5.5237      0.0188         0.415
+

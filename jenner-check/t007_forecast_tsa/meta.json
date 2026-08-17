@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_forecast_tsa",
+  "source_file": "Time_Series_Analysis/TSA_HW_03.sas",
+  "source_blob_sha": "a6dec7d2d2089b8fc38db8b0fd56a6958544ef56",
+  "source_commit": "0b7e15bd3ab2ccd653beea214bd80de0489aa033",
+  "notes": "PROC FORECAST (exponential smoothing) exercise from TSA_HW_03.sas: a monthly index series forecast 6 periods ahead, run twice with different starting values (default vs ASTART=9.3) exactly as the source does with its three ASTART variants. Substituted a small inline CARDS series (36 months, mild upward trend) for the original's `infile 'mindex.txt'` from a hardcoded local path, since the file isn't in the repo; kept the DATE construction (INTNX from 1jan86, MONYY. format) unmodified. Dropped the REFLINE '01may94'd in the PROC SGPLOT calls, since that date falls outside this shorter mock series' range, and the third ASTART variant + the combined out1/out2/out3 plot, to keep the bundle to the core forecast + one comparison run; added a PROC PRINT of the second forecast's OUT= dataset so both PROC FORECAST calls have visible output (the source's own PROC SGPLOT for the second call has no RUN; before the next PROC FORECAST starts)."
+}

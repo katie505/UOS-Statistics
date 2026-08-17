@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T17:12:08.234004Z",
+  "_captured_run_id": "r_1f055b60f39841e9be53c0f3f66861f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLM statement used.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote medicine (20 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
